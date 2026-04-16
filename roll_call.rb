@@ -8,7 +8,10 @@ module FRZProductionTools
     EXTENSION_CREATOR = 'OpenAI Codex'.freeze
 
     unless file_loaded?(__FILE__)
-      extension = SketchupExtension.new(EXTENSION_NAME, 'roll_call/main')
+      extension = SketchupExtension.new(
+        EXTENSION_NAME,
+        'FRZ_Production_Tools/Roll-Call/roll_call/main.rb'
+      )
       extension.description = 'Lists all currently selected entities by type and entityID.'
       extension.version = EXTENSION_VERSION
       extension.creator = EXTENSION_CREATOR
